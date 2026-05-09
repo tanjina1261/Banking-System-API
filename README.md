@@ -25,6 +25,10 @@ This project demonstrates basic backend development concepts including REST APIs
 
 ---
 
+### Swagger UI
+
+---
+
 ## 🚀 How to Run
 
 1. Clone the repository
